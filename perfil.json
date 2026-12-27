@@ -2,6 +2,23 @@
   "format": "tidp-1",
   "profile": {
     "name": "Leandro Delgado",
-    "bio": "HYDRO"
+    "bio": "HYDRO",
+    "tel": "2216781681",
+    "mail": "leandrodelgadozoo@gmail.com",
+    "ssid": "TP_LINK",
+    "holder": "Leandro Delgado",
+    "alias1": "LIOZORD12.LP",
+    "bank1": "PROVINCIA SANSI:",
+    "alias2": "LEADELGADO12",
+    "bank2": "PROVINCIA MUNI",
+    "alias3": "LioDelgado",
+    "bank3": "FRANCES",
+    "alias4": "liozordx",
+    "bank4": "Naranja X:",
+    "alias5": "leacomida.mp",
+    "bank5": "Mercado pago:",
+    "alias6": "LDELGAD431.ST",
+    "bank6": "SATOSHI TANGO",
+    "accent": "#9ccbff"
   }
 }
